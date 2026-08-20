@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "benchmark": "binary self-dual [4,2,2] toy search",
+  "already_examined_intervals": [],
+  "allowed_template": "toy_binary_self_dual_code_search",
+  "max_tasks": 3
+}

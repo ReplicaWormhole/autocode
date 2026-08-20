@@ -1,0 +1,33 @@
+# Local credentials and machine-specific configuration.
+.env
+.env.*
+!.env.example
+
+# Generated SQLite ledgers and content-addressed artifacts.
+runtime/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Local virtual environments, caches, and test output.
+.venv/
+.hypothesis/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+coverage.xml
+htmlcov/
+
+# Python bytecode is local interpreter cache, never source.
+__pycache__/
+*.py[cod]
+
+# TeX and PDF outputs belong in separately curated releases.
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
